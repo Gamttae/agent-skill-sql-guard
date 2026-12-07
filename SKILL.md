@@ -1,6 +1,6 @@
 ---
 name: sql-guard
-description: Lint SQL files for the queries that hurt: SELECT star, DELETE and UPDATE without WHERE, SELECT without LIMIT, DROP without IF EXISTS, and INSERT without a column list. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use before running a migration, when a query is slow, before a DELETE or UPDATE on production, or in code review.
+description: "Lint SQL files for the queries that hurt: SELECT star, DELETE and UPDATE without WHERE, SELECT without LIMIT, DROP without IF EXISTS, and INSERT without a column list. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use before running a migration, when a query is slow, before a DELETE or UPDATE on production, or in code review."
 ---
 
 # SQL guard
